@@ -1,0 +1,24 @@
+#heading{
+    color:red;
+    font-size: medium;
+}
+
+.box{
+    height: 200px; 
+    width: 200px;
+    border:10px solid black;
+    box-sizing: border-box;
+    margin: 15px;
+    padding: 10px;
+    color:blue;
+    text-align: center;
+}
+
+.para{
+    color:aqua;
+    font-size: medium;
+}
+
+.newpara{
+    text-decoration: lawngreen;
+}
